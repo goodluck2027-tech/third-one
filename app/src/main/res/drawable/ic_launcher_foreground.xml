@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document Sheet -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,24 L64,24 L74,34 L74,80 C74,82.2 72.2,84 70,84 L38,84 C35.8,84 34,82.2 34,80 Z" />
+    <!-- Folded Corner -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M64,24 L64,34 L74,34 Z" />
+    <!-- Lines on document -->
+    <path
+        android:fillColor="#0F2942"
+        android:pathData="M41,40 L59,40 L59,43 L41,43 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M41,48 L67,48 L67,50.5 L41,50.5 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M41,55 L67,55 L67,57.5 L41,57.5 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M41,62 L56,62 L56,64.5 L41,64.5 Z" />
+    <!-- Notary Seal Circle -->
+    <path
+        android:fillColor="#0E7C66"
+        android:pathData="M63,69 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60.2,69.2 L62.3,71.3 L66.3,66.8 L67.8,68.2 L62.3,74.2 L58.7,70.7 Z" />
+    <!-- Top Gold Stamp Bar -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M41,30 L57,30 L57,34.5 L41,34.5 Z" />
+</vector>

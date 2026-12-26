@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GL 2027 Antigvty0.1</string>
+    <string name="notification_channel_dues">Bond Due Reminders</string>
+    <string name="notification_channel_eod">End of Day Summary</string>
+</resources>
